@@ -9,14 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
   <link rel="manifest" href="manifest.json">
 </head>
 <body class="is-splash">
 
   <!-- شاشة الترحيب الرئيسية -->
   <div id="splash-screen" class="splash-screen" role="region" aria-label="شاشة الترحيب">
-    <img src="images/welcome.jpg" alt="أهلاً بك معنا في تطبيق براعم الإيمان" class="splash-img">
+    <img src="welcome.jpg" alt="أهلاً بك معنا في تطبيق براعم الإيمان" class="splash-img">
     <div class="splash-actions">
       <button type="button" class="splash-start-btn" onclick="KidsApp.enterApp()">هَيَّا نَبْدَأ! 🚀</button>
     </div>
@@ -44,43 +44,43 @@
       <div class="art-grid">
         <!-- ١. هيّا بنا نتعلّم -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('learn-hub-screen')" aria-label="هيّا بنا نتعلّم">
-          <img data-sec-img="sec-learn" data-default-src="images/sec-learn.jpg" src="images/sec-learn.jpg" alt="هيّا بنا نتعلّم">
+          <img data-sec-img="sec-learn" data-default-src="sec-learn.jpg" src="images/sec-learn.jpg" alt="هيّا بنا نتعلّم">
         </button>
         <!-- ٢. معلّم القرآن -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('quran-hub-screen')" aria-label="معلّم القرآن">
-          <img data-sec-img="sec-quran" data-default-src="images/sec-quran.jpg" src="images/sec-quran.jpg" alt="معلّم القرآن">
+          <img data-sec-img="sec-quran" data-default-src="sec-quran.jpg" src="images/sec-quran.jpg" alt="معلّم القرآن">
         </button>
         <!-- ٣. اعرف دينك -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('deen-hub-screen')" aria-label="اعرف دينك">
-          <img data-sec-img="sec-deen" data-default-src="images/sec-deen.jpg" src="images/sec-deen.jpg" alt="اعرف دينك">
+          <img data-sec-img="sec-deen" data-default-src="sec-deen.jpg" src="images/sec-deen.jpg" alt="اعرف دينك">
         </button>
         <!-- ٤. قصص القرآن -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('stories-screen')" aria-label="قصص القرآن">
-          <img data-sec-img="sec-stories" data-default-src="images/sec-stories.jpg" src="images/sec-stories.jpg" alt="قصص القرآن">
+          <img data-sec-img="sec-stories" data-default-src="sec-stories.jpg" src="images/sec-stories.jpg" alt="قصص القرآن">
         </button>
         <!-- ٥. ذكري وتسبيحي -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('adhkar-screen')" aria-label="ذكري وتسبيحي">
-          <img data-sec-img="sec-dhikr" data-default-src="images/sec-dhikr.jpg" src="images/sec-dhikr.jpg" alt="ذكري وتسبيحي">
+          <img data-sec-img="sec-dhikr" data-default-src="sec-dhikr.jpg" src="images/sec-dhikr.jpg" alt="ذكري وتسبيحي">
         </button>
         <!-- ٦. مهامي اليومية -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('tasks-screen')" aria-label="مهامي اليومية">
-          <img data-sec-img="sec-tasks" data-default-src="images/sec-tasks.jpg" src="images/sec-tasks.jpg" alt="مهامي اليومية">
+          <img data-sec-img="sec-tasks" data-default-src="sec-tasks.jpg" src="images/sec-tasks.jpg" alt="مهامي اليومية">
         </button>
         <!-- ٧. كنوز المعرفة -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('knowledge-hub-screen')" aria-label="كنوز المعرفة">
-          <img data-sec-img="sec-knowledge" data-default-src="images/sec-knowledge.jpg" src="images/sec-knowledge.jpg" alt="كنوز المعرفة">
+          <img data-sec-img="sec-knowledge" data-default-src="sec-knowledge.jpg" src="images/sec-knowledge.jpg" alt="كنوز المعرفة">
         </button>
         <!-- ٨. أسئلة ومسابقات -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('quiz-hub-screen')" aria-label="أسئلة ومسابقات">
-          <img data-sec-img="sec-quiz" data-default-src="images/sec-quiz.jpg" src="images/sec-quiz.jpg" alt="أسئلة ومسابقات">
+          <img data-sec-img="sec-quiz" data-default-src="sec-quiz.jpg" src="images/sec-quiz.jpg" alt="أسئلة ومسابقات">
         </button>
         <!-- ٩. ألغاز وألعاب -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('games-hub-screen')" aria-label="ألغاز وألعاب">
-          <img data-sec-img="sec-games" data-default-src="images/sec-games.jpg" src="images/sec-games.jpg" alt="ألغاز وألعاب">
+          <img data-sec-img="sec-games" data-default-src="sec-games.jpg" src="images/sec-games.jpg" alt="ألغاز وألعاب">
         </button>
         <!-- ١٠. أناشيد إسلامية -->
         <button type="button" class="art-card" onclick="KidsApp.showScreen('nasheed-screen')" aria-label="أناشيد إسلامية">
-          <img data-sec-img="sec-nasheed" data-default-src="images/sec-nasheed.jpg" src="images/sec-nasheed.jpg" alt="أناشيد إسلامية">
+          <img data-sec-img="sec-nasheed" data-default-src="sec-nasheed.jpg" src="images/sec-nasheed.jpg" alt="أناشيد إسلامية">
         </button>
       </div>
       <div id="custom-sections-grid" class="art-grid" style="margin-top:12px;"></div>
@@ -94,28 +94,28 @@
       </div>
       <div class="art-grid">
         <button type="button" class="art-card" onclick="KidsApp.showScreen('letters-screen')" aria-label="الحروف العربية">
-          <img src="images/learn-ar-letters.jpg" alt="هيّا نتعلّم الحروف العربية">
+          <img src="learn-ar-letters.jpg" alt="هيّا نتعلّم الحروف العربية">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('en_letters')" aria-label="الحروف الإنجليزية">
-          <img src="images/learn-en-letters.jpg" alt="هيّا نتعلّم الحروف الإنجليزية">
+          <img src="learn-en-letters.jpg" alt="هيّا نتعلّم الحروف الإنجليزية">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('ar_numbers')" aria-label="الأرقام العربية">
-          <img src="images/learn-ar-numbers.jpg" alt="هيّا نتعلّم الأرقام العربية">
+          <img src="learn-ar-numbers.jpg" alt="هيّا نتعلّم الأرقام العربية">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('en_numbers')" aria-label="الأرقام الإنجليزية">
-          <img src="images/learn-en-numbers.jpg" alt="هيّا نتعلّم الأرقام الإنجليزية">
+          <img src="learn-en-numbers.jpg" alt="هيّا نتعلّم الأرقام الإنجليزية">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('colors')" aria-label="الألوان">
-          <img src="images/learn-colors.jpg" alt="هيّا نتعرّف على الألوان">
+          <img src="learn-colors.jpg" alt="هيّا نتعرّف على الألوان">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('shapes')" aria-label="الأشكال">
-          <img src="images/learn-shapes.jpg" alt="هيّا نتعرّف على الأشكال">
+          <img src="learn-shapes.jpg" alt="هيّا نتعرّف على الأشكال">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('fruits')" aria-label="الفواكه">
-          <img src="images/learn-fruits.jpg" alt="هيّا نتعرّف على الفواكه">
+          <img src="learn-fruits.jpg" alt="هيّا نتعرّف على الفواكه">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openLearnTopic('animals')" aria-label="الحيوانات والطيور">
-          <img src="images/learn-animals.jpg" alt="هيّا نتعرّف على الحيوانات والطيور">
+          <img src="learn-animals.jpg" alt="هيّا نتعرّف على الحيوانات والطيور">
         </button>
       </div>
       <div id="lib-slot-learn"></div>
@@ -138,16 +138,16 @@
       </div>
       <div class="art-grid">
         <button type="button" class="art-card" onclick="KidsApp.showScreen('kids-mushaf-screen')" aria-label="المصحف الملوّن">
-          <img src="images/quran-mushaf.jpg" alt="المصحف الملوّن">
+          <img src="quran-mushaf.jpg" alt="المصحف الملوّن">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.showScreen('tasmee-screen')" aria-label="اختبر حفظك">
-          <img src="images/quran-tasmee.jpg" alt="اختبر حفظك">
+          <img src="quran-tasmee.jpg" alt="اختبر حفظك">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.showScreen('hifz-screen')" aria-label="لعبة الكلمات">
-          <img src="images/quran-words.jpg" alt="لعبة الكلمات">
+          <img src="quran-words.jpg" alt="لعبة الكلمات">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.showScreen('tajweed-screen')" aria-label="التجويد البسيط">
-          <img src="images/quran-tajweed.jpg" alt="التجويد البسيط">
+          <img src="quran-tajweed.jpg" alt="التجويد البسيط">
         </button>
       </div>
       <div id="lib-slot-quran"></div>
@@ -208,22 +208,22 @@
       </div>
       <div class="art-grid">
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('islam')" aria-label="أركان الإسلام">
-          <img src="images/deen-islam.jpg" alt="أركان الإسلام">
+          <img src="deen-islam.jpg" alt="أركان الإسلام">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('iman')" aria-label="أركان الإيمان">
-          <img src="images/deen-iman.jpg" alt="أركان الإيمان">
+          <img src="deen-iman.jpg" alt="أركان الإيمان">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('wudu')" aria-label="تعلّم الوضوء">
-          <img src="images/deen-wudu.jpg" alt="تعلّم الوضوء">
+          <img src="deen-wudu.jpg" alt="تعلّم الوضوء">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('prayer')" aria-label="تعلّم الصلاة">
           <img src="images/deen-prayer.jpg" alt="تعلّم الصلاة">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('manners')" aria-label="أخلاق المسلم">
-          <img src="images/deen-manners.jpg" alt="أخلاق المسلم">
+          <img src="deen-manners.jpg" alt="أخلاق المسلم">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openDeenTopic('events')" aria-label="الأعياد والمناسبات">
-          <img src="images/deen-events.jpg" alt="الأعياد والمناسبات">
+          <img src="deen-events.jpg" alt="الأعياد والمناسبات">
         </button>
       </div>
       <div id="lib-slot-deen"></div>
@@ -530,16 +530,16 @@
       </div>
       <div class="art-grid">
         <button type="button" class="art-card" onclick="KidsApp.openStoryCategory('prophets')" aria-label="قصص الأنبياء">
-          <img src="images/stories-prophets.jpg" alt="قصص الأنبياء">
+          <img src="stories-prophets.jpg" alt="قصص الأنبياء">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openStoryCategory('animals')" aria-label="قصص الحيوان في القرآن">
-          <img src="images/stories-animals.jpg" alt="قصص الحيوان في القرآن">
+          <img src="stories-animals.jpg" alt="قصص الحيوان في القرآن">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openStoryCategory('women')" aria-label="قصص النساء في القرآن">
-          <img src="images/stories-women.jpg" alt="قصص النساء في القرآن">
+          <img src="stories-women.jpg" alt="قصص النساء في القرآن">
         </button>
         <button type="button" class="art-card" onclick="KidsApp.openStoryCategory('wonders')" aria-label="قصص وعجائب في القرآن">
-          <img src="images/stories-wonders.jpg" alt="قصص وعجائب في القرآن">
+          <img src="stories-wonders.jpg" alt="قصص وعجائب في القرآن">
         </button>
       </div>
     </section>
@@ -838,11 +838,11 @@
 
   <div id="toast" class="toast" role="status"></div>
 
-  <script src="js/data.js"></script>
-  <script src="js/quran-teacher.js"></script>
-  <script src="js/parent-library.js"></script>
-  <script src="js/games.js"></script>
-  <script src="js/app.js"></script>
+  <script src="data.js"></script>
+  <script src="quran-teacher.js"></script>
+  <script src="parent-library.js"></script>
+  <script src="games.js"></script>
+  <script src="app.js"></script>
   <!-- قارئ الكتاب الملوّن للقصص -->
   <div id="story-book-modal" class="story-book-overlay" role="dialog" aria-modal="true" aria-label="كتاب القصة الملوّن" style="display:none;">
     <div class="story-book-card">
