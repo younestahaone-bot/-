@@ -18,13 +18,13 @@ jobs:
       - name: Prepare web assets in www
         run: |
           mkdir -p www
-          cp -r index.html style.css app.js data.js sw.js manifest.json *.jpg www/ 2>/dev/null || true
+          cp -r index.html style.css app.js data.js sw.js manifest.json *.jpg *.png www/ 2>/dev/null || true
 
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
 
       - name: Init Capacitor Android project
         run: |
